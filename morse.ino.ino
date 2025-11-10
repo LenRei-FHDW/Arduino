@@ -2,7 +2,7 @@ constexpr int DIT_LENGTH = 200;
 constexpr int DAH_EXTRA_LENGTH = 2*DIT_LENGTH;
 constexpr int SYMBOL_PAUSE_LENGTH = DIT_LENGTH;
 constexpr int CHAR_PAUSE_EXTRA_LENGTH = 2*DIT_LENGTH;
-constexpr int WORD_PAUSE_EXTRA_LENGTH = 6*DIT_LENGTH;
+constexpr int WORD_PAUSE_EXTRA_LENGTH = 4*DIT_LENGTH;
 
 enum Morse {
   DIT,
@@ -124,7 +124,7 @@ void outputMorse(const MorseList& morseList) {
         break;
       case WORD_PAUSE:
         digitalWrite(LED_BUILTIN, LOW);
-        Serial.print("______");
+        Serial.print("____");
         delay(WORD_PAUSE_EXTRA_LENGTH);
     }
   }
