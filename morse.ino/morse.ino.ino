@@ -98,7 +98,7 @@ MorseList morseString(const String& inputString) {
   for (size_t i = 0; i < index; ++i)
     trimmed[i] = morseList[i];
 
-  delete[] morseList;  // alten großen Block freigeben
+  delete[] morseList;
   return {trimmed, index};
 }
 
